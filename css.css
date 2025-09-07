@@ -1,0 +1,28 @@
+.main{
+  text-align: center;
+  align-items: center;
+  color: white;
+}
+
+body{
+  margin-top: 15rem;
+}
+
+*{
+
+  background-color: black;
+}
+.btn{
+  background-color: pink;
+  height: 5rem;
+  width: 9rem;
+  border: 2px solid brown;
+  border-radius: 12px;
+  font-size: 2rem;
+
+}
+
+.btn:hover{
+  cursor: pointer;
+  background-color: rgb(205, 189, 191);
+}
